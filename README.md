@@ -72,11 +72,6 @@ The article reference will be added here after publication. Citation metadata is
 
 ## About GWK Security
 
-<a href="https://gwksecurity.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/gwk-logo-light.png">
-  <img src=".github/gwk-logo-dark.png" alt="GWK Security" width="160" align="right">
-</picture></a>
-
 [GWK Security](https://gwksecurity.com) develops quantitative intelligence for cryptographic and quantum exposure. Its Quantum Exposure Index (IEQ) measures exposure to quantum-breakable cryptography in a comparable, explainable score, with a public methodology. This work is part of its research on the physical layer of quantum-safe communication.
 
 Contact: [contato@gwksecurity.com](mailto:contato@gwksecurity.com)
