@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the associated article."
+title: "Detectability Limits for Intra-Block Temporal Drift in Entanglement-Based Quantum Key Distribution"
+authors:
+  - family-names: Marcelino
+    given-names: Rafael Duarte
+  - family-names: Garcia
+    given-names: Julio Smanioto
+  - family-names: Rufino
+    given-names: Matheus
+version: 1.0.0
+license: MIT
+date-released: 2026-12-07

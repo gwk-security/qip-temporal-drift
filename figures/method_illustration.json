@@ -1,0 +1,19 @@
+{
+  "illustration_only": true,
+  "n": 2000,
+  "e0": 0.05,
+  "delta": 0.03,
+  "K": 100,
+  "observed_mean": 0.05,
+  "record_seed": 53,
+  "shuffle_seed": 20261126,
+  "rng": "NumPy PCG64/default_rng",
+  "permutations": 199,
+  "T_n": 0.5165317028024514,
+  "critical_value": 0.28621670111997305,
+  "critical_order_statistic": 190,
+  "monte_carlo_p": 0.005,
+  "expected_mean": 0.05,
+  "seed_selection": "Seed 53 is the first nonnegative integer seed producing exactly K=100 errors with default_rng(seed).binomial(1, probabilities). Selection was for the exact block mean, not an estimate of power. The generator only draws the fixed selected record, without a search.",
+  "band": "Symmetric simultaneous envelope \u00b1 the 190th smallest of 199 shuffled maximum absolute scaled CUSUM values; observed record excluded from this quantile and included via the +1 Monte Carlo p-value."
+}
