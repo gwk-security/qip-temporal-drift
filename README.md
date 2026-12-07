@@ -20,7 +20,7 @@ Quantum key distribution (QKD) checks the health of a link by averaging the erro
 This repository accompanies the article **"Detectability Limits for Intra-Block Temporal Drift in Entanglement-Based Quantum Key Distribution"** by Rafael Duarte Marcelino, Julio Smanioto Garcia and Matheus Rufino. The article shows how small such a drift can be and still be detected from outcomes that the protocol already discloses, and it gives a test that reaches that limit.
 
 <p align="center">
-  <img src="figures/Figure3.png" alt="Rejection rates of the aggregate tests and of the CUSUM test in the E91-type simulation" width="720">
+  <img src=".github/overview.png" alt="Share of blocks flagged as drifting by the average error rate, the CHSH value and the CUSUM test on the order of errors, in a simulated E91-type link with sinusoidal polarization drift" width="760">
 </p>
 
 ## Key results
@@ -30,7 +30,7 @@ This repository accompanies the article **"Detectability Limits for Intra-Block 
 - **Beyond E91.** In a BB84 example with a time-localized intercept-resend, the CUSUM test flags 84.6% and 100% of blocks, against 4.4% and 5.8% for the aggregate test.
 - **No extra cost.** The test only reorders data that parameter estimation already discloses. It complements error correction and privacy amplification; it does not replace them.
 
-Every number above can be regenerated from this repository in a few minutes.
+Every number above can be regenerated from this repository in a few minutes. The overview image is drawn from `simulation/protocol_results.csv` by `.github/make_readme_figure.py`.
 
 ## Setup
 
